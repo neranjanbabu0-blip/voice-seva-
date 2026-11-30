@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f2e9" /><title>CivicSuno — Officer Console</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="civic-admin.css" /><link rel="stylesheet" href="civic-extras.css" />
+  </head>
+  <body class="officer-body">
+    <div class="announcement"><span class="ashoka">✳</span> CIVICSUNO · MUNICIPAL OFFICER CONSOLE <span class="announce-side">AUTHORIZED OPERATIONS VIEW</span></div>
+    <header class="topbar"><a class="brand" href="/"><span class="brand-mark"><span>c</span><i>•</i></span><span>Civic<span class="brand-light">Suno</span></span></a><div class="officer-top"><span class="secure-label">◉ AUTHORIZED VIEW</span><a class="nav-cta" href="/">← Citizen experience</a></div></header>
+    <main class="officer-main">
+      <section class="officer-heading"><div><div class="section-kicker">CITIZEN SERVICE OPERATIONS</div><h1>Neighbourhood<br /><em>issue desk.</em></h1><p>Citizen reports, organized for review and routing.</p></div><div class="officer-clock"><span class="pulse-dot"></span> REPORT QUEUE <small>ROUTE VERIFIED REPORTS THROUGH YOUR CITY’S SERVICE PROCESS</small></div></section>
+      <section class="officer-auth" id="auth-panel"><div><strong>Officer access</strong><p>Enter the server access code to load the private report queue.</p></div><form id="auth-form"><label for="admin-token">ACCESS CODE</label><div><input id="admin-token" type="password" autocomplete="current-password" placeholder="Enter access code" required /><button type="submit">OPEN QUEUE ↗</button></div><small id="auth-error" aria-live="polite"></small></form></section>
+      <section class="officer-dashboard hidden" id="dashboard">
+        <div class="officer-stats"><article><span>OPEN REPORTS</span><strong id="open-count">—</strong><small>Awaiting resolution</small></article><article><span>HIGH PRIORITY</span><strong id="urgent-count">—</strong><small>High and urgent items</small></article><article><span>TOP CATEGORY</span><strong id="top-category">—</strong><small>By report volume</small></article><article><span>NEEDS LOCATION</span><strong id="location-count">—</strong><small>Follow-up may be needed</small></article></div>
+        <div class="queue-head"><div><div class="section-kicker">THE REPORT QUEUE</div><h2>Sorted for attention.</h2></div><div class="queue-controls"><label><span>FILTER</span><select id="category-filter"><option value="all">All categories</option><option>Roads</option><option>Water</option><option>Sanitation</option><option>Streetlights</option><option>Public spaces</option><option>Other</option></select></label><button id="refresh">↻ REFRESH QUEUE</button></div></div>
+        <div class="queue-notice" id="queue-notice" aria-live="polite"></div><div class="report-list" id="report-list"></div>
+      </section>
+      <footer class="officer-footer"><span>CIVICSUNO · CIVIC SERVICE PLATFORM</span><span>CITIZEN REPORTS SHOULD ALWAYS BE REVIEWED BY RESPONSIBLE OFFICIALS.</span><span>SCALER × WISPR FLOW ✳</span></footer>
+    </main>
+    <script src="admin.js"></script>
+  </body>
+</html>
